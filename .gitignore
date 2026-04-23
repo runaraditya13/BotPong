@@ -1,0 +1,6 @@
+# Mengabaikan folder cache python
+__pycache__/
+
+# Mengabaikan file rahasia
+.env
+temponginbot-*.json
